@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.annoyance.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["KeyboardMixin", "MouseMixin", "KeyboardInputMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

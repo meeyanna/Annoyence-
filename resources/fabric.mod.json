@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "annoyance",
+  "version": "1.4.1",
+  "name": "Annoyance",
+  "description": "Makes your controls slightly unreliable. F7 opens settings, F8 toggles it.",
+  "environment": "client",
+  "icon": "assets/annoyance/icon.png",
+  "authors": ["meeyanna"],
+  "contact": { "homepage": "https://github.com/meeyanna/Annoyence-", "sources": "https://github.com/meeyanna/Annoyence-" },
+  "entrypoints": { "client": ["dev.annoyance.AnnoyanceClient"] },
+  "mixins": ["annoyance.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.11", "java": ">=21" }
+}

@@ -1,0 +1,1 @@
+package net.minecraft; public abstract class class_357 extends class_339 { protected double field_22753; public class_357(int x,int y,int w,int h,class_2561 t,double v){} protected abstract void method_25346(); protected abstract void method_25344(); }
